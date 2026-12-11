@@ -14,6 +14,6 @@
 ## 確認課題
 
 1. 手順 7 のエラーのうち `ClassNotFoundException` を含む行:
-   -
+   - 原因: java.lang.ClassNotFoundException: MainKt
 2. 何を直したか。なぜそれで動くようになったか。
    -
